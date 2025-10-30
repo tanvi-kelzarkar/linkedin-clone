@@ -1,0 +1,18 @@
+/* frontend/src/index.css (Standard CSS) */
+
+/* Reset for clean look */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6f8; /* Clean, LinkedIn-like background gray */
+}
+
+/* Ensure the main content area has padding for the fixed navbar */
+main {
+    padding-top: 60px; 
+}
