@@ -40,8 +40,8 @@ The application includes all core requirements and several advanced bonus featur
 | Item | Status | Link |
 | :--- | :--- | :--- |
 | **Live Project Link** | Deployed | **[https://melodic-druid-99ff39.netlify.app](https://melodic-druid-99ff39.netlify.app)** |
-| **GitHub Repository (Frontend)** | Complete | [**[YOUR FRONTEND REPO URL HERE]** ](https://github.com/tanvi-kelzarkar/linkedin-clone/tree/main/frontend)|
-| **GitHub Repository (Backend)** | Complete | [**[YOUR BACKEND REPO URL HERE]**](https://github.com/tanvi-kelzarkar/linkedin-clone/tree/main/backend) |
+| **GitHub Repository (Frontend)** | Complete | [**[FRONTEND REPO LINK]** ](https://github.com/tanvi-kelzarkar/linkedin-clone/tree/main/frontend)|
+| **GitHub Repository (Backend)** | Complete | [**[BACKEND REPO LINK]**](https://github.com/tanvi-kelzarkar/linkedin-clone/tree/main/backend) |
 
 ---
 
