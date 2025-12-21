@@ -1,9 +1,7 @@
-# 🚀 Full Stack Internship Assignment: Simple LinkedIn Clone
+# 🚀 Full Stack Project : Simple LinkedIn Clone
 
 ## Project Overview
 This project is a simplified clone of LinkedIn's core feed functionality, built to demonstrate full-stack proficiency, including user authentication, CRUD operations, and media handling.
-
----
 
 ## ✨ Features Implemented
 
